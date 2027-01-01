@@ -1,7 +1,6 @@
 2 python testing.py                                                                                                                                                       
    3 clear                                                                                                                                                                   
-   4 ls                                                                                                                                                                      
-   5 ls -l                                                                                                                                                                   
+   4 ls                                                                                                                                                                                                                                                                                                
    6 clear                                                                                                                                                                   
    7 rm testing.py                                                                                                                                                           
    8 ls                                                                                                                                                                      
@@ -28,4 +27,7 @@
   29 rm testing.py                                                                                                                                                           
   30 git status                                                                                                                                                              
   31 git restore testing.py                                                                                                                                                  
-  32 clear    
+  32 clear   
+
+  git clone
+  fork 
