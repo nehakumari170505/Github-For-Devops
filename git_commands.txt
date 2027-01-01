@@ -1,0 +1,31 @@
+2 python testing.py                                                                                                                                                       
+   3 clear                                                                                                                                                                   
+   4 ls                                                                                                                                                                      
+   5 ls -l                                                                                                                                                                   
+   6 clear                                                                                                                                                                   
+   7 rm testing.py                                                                                                                                                           
+   8 ls                                                                                                                                                                      
+   9 clear                                                                                                                                                                   
+  10 git init                                                                                                                                                                
+  11 dir -a                                                                                                                                                                  
+  12 dir                                                                                                                                                                     
+  13 clear                                                                                                                                                                   
+  14 dir -Force                                                                                                                                                              
+  15 git status                                                                                                                                                              
+  16 clear                                                                                                                                                                   
+  17 git status                                                                                                                                                              
+  18 clear                                                                                                                                                                   
+  19 git add testing.py                                                                                                                                                      
+  20 git status                                                                                                                                                              
+  21 git rm --caches testing.py                                                                                                                                              
+  22 git status                                                                                                                                                              
+  23 git rm --cached testing.py                                                                                                                                              
+  24 git status                                                                                                                                                              
+  25 clear                                                                                                                                                                   
+  26 git add .                                                                                                                                                               
+  27 git status                                                                                                                                                              
+  28 git commit -m "added testing files"                                                                                                                                     
+  29 rm testing.py                                                                                                                                                           
+  30 git status                                                                                                                                                              
+  31 git restore testing.py                                                                                                                                                  
+  32 clear    
