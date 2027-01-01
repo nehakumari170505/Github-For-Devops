@@ -37,4 +37,11 @@
 
 
   this is new changes are adding
+
+  git pull origin main
+
+  git branch dev (to create a new branch)
+  git checkout
+
+  git push -origin dev
   
