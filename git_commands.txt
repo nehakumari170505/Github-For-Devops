@@ -31,3 +31,7 @@
 
   git clone
   fork 
+  git remote set-url origin "repositry url"
+  git remote -v
+  git push -u origin main
+  
